@@ -1,0 +1,13 @@
+#!/bin/bash
+# Backup script
+# Author: Nicola Fernando
+
+SOURCE_DIR="$HOME/backup-script/test-data"
+BACKUP_DIR="$HOME/backups"
+DATE=$(date '+%Y-%m-%d_%H-%M')
+FILE_NAME="backup-$DATE.tar.gz"
+
+mkdir -p "$BACKUP_DIR"
+tar -czf "$BACKUP_DIR/$FILE_NAME" -C "$SOURCE_DIR" .
+
+echo "Backup created: $BACKUP_DIR/$FILE_NAME"
