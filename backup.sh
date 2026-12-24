@@ -11,3 +11,4 @@ mkdir -p "$BACKUP_DIR"
 tar -czf "$BACKUP_DIR/$FILE_NAME" -C "$SOURCE_DIR" .
 
 echo "Backup created: $BACKUP_DIR/$FILE_NAME"
+echo "$(date '+%Y-%m-%d %H:%M') - Created $FILE_NAME" >> "$BACKUP_DIR/backup.log"
